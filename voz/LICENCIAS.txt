@@ -1,0 +1,31 @@
+Reconocimiento de voz sin conexión
+
+motor.js        vosk-browser 0.0.8, https://github.com/ccoreilly/vosk-browser
+                Vosk, https://github.com/alphacep/vosk-api
+modelo-2.tar.gz vosk-model-small-es-0.42, https://alphacephei.com/vosk/models
+
+Cambios hechos para FinoraX:
+- motor.js: borra los modelos guardados de versiones anteriores.
+- modelo-2.tar.gz: en graph/Gr.fst se da más peso a las palabras que usa la app
+  (borra, quita, gasto, ingreso...) y «bison» pasa a ser «bizum».
+
+Todos con licencia Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+Solo en la app de escritorio:
+
+encoder, decoder, joiner y tokens
+                stt_es_fastconformer_hybrid_large_pc, de NVIDIA, convertido por el proyecto sherpa-onnx
+                https://huggingface.co/nvidia/stt_es_fastconformer_hybrid_large_pc
+                Licencia CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+sherpa-onnx     https://github.com/k2-fsa/sherpa-onnx, licencia Apache 2.0
+onnxruntime     https://github.com/microsoft/onnxruntime, licencia MIT
+silero_vad.onnx https://github.com/snakers4/silero-vad, licencia MIT
+
+Voz con la que habla el asistente (es sintética: la genera un programa)
+
+Supertonic 3    de Supertone, convertido a int8 por el proyecto sherpa-onnx
+                https://huggingface.co/supertone-oss-archive/supertonic-3
+                Licencia BigScience Open RAIL-M, completa en LICENCIA-Supertonic.txt.
+                Quien use o pase a otros esta voz tiene que respetar las limitaciones de uso de su anexo A.
+En el ordenador viene con la app; en el navegador se descarga solo si se pide, junto con
+onnxruntime-web, https://github.com/microsoft/onnxruntime, licencia MIT.
